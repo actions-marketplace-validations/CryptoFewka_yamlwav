@@ -5,7 +5,7 @@
 # Direct dependencies. pytest 9 requires Python 3.10+.
 pytest==8.4.2
 ruamel.yaml==0.19.1
-PyYAML==6.0.3
+PyYAML==6.0.5
 
 # Transitive dependencies. iniconfig 2.2+ requires Python 3.10+.
 iniconfig==2.1.0
